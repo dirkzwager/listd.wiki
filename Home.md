@@ -1,13 +1,26 @@
 Welcome to the listd wiki!
 
 **What:**
-listd is a namespace containing a collection of routines implementing a dialect of Lisp called Scheme and is written in C++.
+listd is an interpreter for a toy language I wrote and is based upon a dialect of Lisp called Scheme. The interpreter is written in C++ and allows you to evaluate scheme code within C++. 
 
 **Who:**
-Anybody who likes to muck around with programming languages. 
+Anybody who (like me) likes to experiment with programming languages. 
 
 **Why:**
-Because because I love both C++ and Lisp and that makes listd even nicer! 
+Because because I love both C++ and Lisp and that makes listd the best of two world! My goal was to set out and develop a scriptable language for use in C++.
 
 **Why not:**
 There isn't any garbage collection which pretty much makes it useless for solving real world problems. For solving real world problems check out GNU Guile at: http://www.gnu.org/software/guile/
+
+**How**
+
+On a 64-bits Linux machine: 
+$ tar -xvf Listd.tar
+$ cd Listd 
+$ make && make clean
+$ ./listd 
+
+% (define example (lambda (x) (* x x)))
+example 
+% (example 2) 
+4 
