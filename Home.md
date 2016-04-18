@@ -12,21 +12,14 @@ Because because I love both C++ and Lisp and that makes listd the best of two wo
 **Why not:**
 There isn't any garbage collection which pretty much makes it useless for solving real world problems. For solving real world problems check out GNU Guile at: http://www.gnu.org/software/guile/
 
-**How**
+**How:**
 
 On a 64-bits Linux machine: 
 $ tar -xvf Listd.tar
-
 $ cd Listd 
-
 $ make && make clean
-
 $ ./listd 
-
 % (define example (lambda (x) (* x x)))
-
 example 
-
 % (example 2) 
-
 4 
