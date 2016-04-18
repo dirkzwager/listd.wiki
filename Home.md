@@ -16,11 +16,17 @@ There isn't any garbage collection which pretty much makes it useless for solvin
 
 On a 64-bits Linux machine: 
 $ tar -xvf Listd.tar
+
 $ cd Listd 
+
 $ make && make clean
+
 $ ./listd 
 
 % (define example (lambda (x) (* x x)))
+
 example 
+
 % (example 2) 
+
 4 
