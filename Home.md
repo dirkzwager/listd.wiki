@@ -10,23 +10,24 @@ Anybody who (like me) likes to experiment with programming languages.
 Because because I love both C++ and Lisp and that makes listd the best of two world! My goal was to set out and develop a scriptable language for use in C++.
 
 **Why not:**
-There isn't any garbage collection which pretty much makes it useless for solving real world problems. For solving real world problems check out GNU Guile at: http://www.gnu.org/software/guile/
+There isn't any garbage collection which pretty much makes it useless for solving real world problems. Also the language really should be considered as a toy experiment to learn from. For solving real world problems check out GNU Guile at: http://www.gnu.org/software/guile/ 
 
 **How:**
 
 On a 64-bits Linux machine: 
-$ tar -xvf Listd.tar
 
-$ cd Listd 
+    $ tar -xvf Listd.tar
 
-$ make && make clean
+    $ cd Listd 
 
-$ ./listd 
+    $ make && make clean
 
-% (define example (lambda (x) (* x x)))
+    $ ./listd 
 
-example 
+    % (define example (lambda (x) (* x x)))
 
-% (example 2) 
+    example 
 
-4 
+    % (example 2) 
+
+    4 
