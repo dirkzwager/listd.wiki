@@ -1,7 +1,7 @@
 Welcome to the listd wiki!
 
 **What:**
-listd is an interpreter for a toy language I developed and is based upon a dialect of Lisp called Scheme. The interpreter is written in C++ and allows you to evaluate Scheme code within C++. 
+listd is an interpreter I developed for educational purposes and is based upon a dialect of Lisp called Scheme. The interpreter is written in C++ and allows you to evaluate Scheme code within C++. 
 
 **Who:**
 Anybody who (like me) likes to experiment with programming languages. 
@@ -24,10 +24,10 @@ On a 64-bits Linux machine:
 
     $ ./listd 
 
-    % (define example (lambda (x) (* x x)))
+    % (define (fib n) (if (<= n 2) 1 (+ (fib (- n 1)) (fib (- n 2)))))
 
     example 
 
-    % (example 2) 
+    % (fib 2) 
 
     4 
