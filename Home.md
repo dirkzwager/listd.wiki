@@ -28,6 +28,6 @@ On a 64-bits Linux machine:
 
     example 
 
-    % (fib 2) 
+    % (fib 36) 
 
-    4 
+    14930352
